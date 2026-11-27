@@ -24,7 +24,6 @@ SDET with 3.5 years of experience in telecom Business Support Systems (BSS). I d
 **AI in testing:** Agentic test generation · Playwright MCP · Playwright CLI · Multi-agent orchestration (Pi + Herdr) · LLM APIs
 **CI/CD and cloud:** Jenkins · GitHub Actions · Docker · Git · AWS EKS
 **Data and platforms:** MongoDB · Kibana · Salesforce · Zuora
-**Also:** Python · Pytest · Java · Spring Boot · MySQL
 **Process:** Agile · Scrum · Jira · TestRail
 
 ## 📌 Featured repositories
@@ -33,8 +32,6 @@ SDET with 3.5 years of experience in telecom Business Support Systems (BSS). I d
 | [Playwright-UI-automation-framework-w-Js](https://github.com/Afzhal-ahmed-s/Playwright-UI-automation-framework-w-Js) | Playwright UI automation framework |
 | [API-Automation-Framework](https://github.com/Afzhal-ahmed-s/API-Automation-Framework) | API automation with Rest Assured and TestNG |
 | [pytest-jenkins-mysql-logging](https://github.com/Afzhal-ahmed-s/pytest-jenkins-mysql-logging) | Pytest with Jenkins, MySQL and logging |
-| [E-commerece](https://github.com/Afzhal-ahmed-s/E-commerece) | E-commerce REST API (Java, Spring Boot) built solo |
-| [grandiose-representative-1104](https://github.com/Afzhal-ahmed-s/grandiose-representative-1104) | Covid-19 vaccine registration REST API (team lead) |
 
 *(Replace the descriptions with a one-line outcome for each repo and add a README to every pinned one.)*
 
